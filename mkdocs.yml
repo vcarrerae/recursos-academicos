@@ -11,7 +11,7 @@ theme:
 
 nav:
   - Inicio: index.md
-  - Avisos: avisos.md
+  - "Avisos": avisos.md
   - Cursos actuales:
     - "[MM] Cálculo Diferencial e Integral": MM_calculo_diferencial_integral.md
     - "[MM] Cálculo Vectorial": MM_calculo_vectorial.md
